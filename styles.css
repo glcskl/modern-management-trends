@@ -142,14 +142,15 @@ img { max-width: 100%; display: block; }
 .dots {
   position: fixed; right: 18px; top: 50%; transform: translateY(-50%);
   z-index: 90; display: flex; flex-direction: column; align-items: flex-end; gap: 9px;
+  mix-blend-mode: difference;
 }
 .dots button {
   width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px;
-  background: rgba(10, 10, 10, .2);
+  background: rgba(255, 255, 255, .38);
   transition: width .25s var(--ease), background .25s;
 }
-.dots button:hover { background: rgba(10, 10, 10, .5); }
-.dots button.is-active { width: 26px; background: var(--ink); }
+.dots button:hover { background: rgba(255, 255, 255, .72); }
+.dots button.is-active { width: 26px; background: #fff; }
 
 /* ─── Hero ─── */
 
