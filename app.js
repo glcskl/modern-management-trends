@@ -8,7 +8,8 @@
   const dots = document.getElementById('dots');
   const counter = document.getElementById('slideCounter');
   const progressBar = document.getElementById('progressBar');
-  const navLinks = Array.from(document.querySelectorAll('.topnav a'));
+  const navLinks = Array.from(document.querySelectorAll('.nav a'));
+  const header = document.getElementById('siteHeader');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const behavior = reduceMotion ? 'auto' : 'smooth';
 
@@ -57,6 +58,9 @@
   }
 
   function currentIndex() {
+    const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;
+    if (atBottom) return sections.length - 1;
+
     const probe = window.scrollY + window.innerHeight * 0.38;
     let index = 0;
     for (let i = 0; i < sections.length; i += 1) {
@@ -80,6 +84,7 @@
       ticking = false;
       setActive(currentIndex());
       updateProgress();
+      if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
     });
   }
 
@@ -88,6 +93,11 @@
   onScroll();
 
   /* Reveal --------------------------------------------------------------- */
+  document.querySelectorAll(
+    '.stat-card, .trend-tile, .trend-card, .person-card, .world-card, ' +
+    '.anatomy__row, .phase-card, .principles li, .quote-panel'
+  ).forEach((node) => node.classList.add('reveal'));
+
   if ('IntersectionObserver' in window && !reduceMotion) {
     const revealer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {

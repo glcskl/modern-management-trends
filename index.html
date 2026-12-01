@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Современные тенденции развития менеджмента · мировой опыт</title>
-<meta name="description" content="Веб-презентация о современных тенденциях развития менеджмента и мировом опыте: человеко-центричность, навыки, agile, самоуправление, гибрид, данные, AI и ESG. Без классических лекционных подходов." />
-<meta name="theme-color" content="#101418" />
+<meta name="description" content="Веб-презентация о современных тенденциях менеджмента и мировом опыте: человеко-центричность, навыки, agile, самоуправление, гибрид, данные, AI и ESG. Люди, кейсы, инфографика." />
+<meta name="theme-color" content="#ffffff" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Современные тенденции развития менеджмента" />
 <meta property="og:description" content="Мировой опыт: от иерархии к адаптивным, человеко-центричным и AI-дополненным организациям." />
@@ -15,25 +15,30 @@
 <body>
 
 <a class="skip-link" href="#trends">Перейти к трендам</a>
-<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="scroll-progress" aria-hidden="true"><i id="progressBar"></i></div>
 
-<header class="topbar">
-  <a class="brand" href="#cover" aria-label="В начало">
-    <img src="./assets/mark.svg" alt="" width="30" height="30" />
-    <span>MGMT<b>/</b>TRENDS</span>
-  </a>
-  <nav class="topnav" aria-label="Основная навигация">
-    <a href="#trends">Тренды</a>
-    <a href="#world">Мировой опыт</a>
-    <a href="#compare">Сравнение</a>
-    <a href="#sources">Источники</a>
-  </nav>
-  <div class="topbar__actions">
-    <span class="counter" id="slideCounter" aria-hidden="true">01 / 15</span>
-    <button class="btn btn--ghost" id="printBtn" type="button" title="Печать или сохранение в PDF">
-      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-      PDF
-    </button>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#cover" aria-label="В начало">
+      <img class="brand__logo" src="./assets/mark.svg" alt="" width="30" height="30" />
+      <span class="brand__text">MGMT<span class="brand__slash">/</span><span class="gradient-text">TRENDS</span></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#context">Контекст</a>
+      <a href="#trends">Тренды</a>
+      <a href="#people">Люди</a>
+      <a href="#world">Мир</a>
+      <a href="#model">Модель</a>
+      <a href="#conclusions">Выводы</a>
+      <a href="#sources">Источники</a>
+    </nav>
+    <div class="header-actions">
+      <span class="counter" id="slideCounter" aria-hidden="true">01 / 12</span>
+      <button class="btn btn--sm btn--outline" id="printBtn" type="button" title="Печать или сохранение в PDF">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        PDF
+      </button>
+    </div>
   </div>
 </header>
 
@@ -42,89 +47,89 @@
 <main>
 
   <!-- 01 · COVER -->
-  <section class="slide cover" id="cover" data-slide data-title="Титул">
-    <div class="cover__glow cover__glow--a" aria-hidden="true"></div>
-    <div class="cover__glow cover__glow--b" aria-hidden="true"></div>
-    <div class="slide-inner cover__inner">
-      <p class="eyebrow eyebrow--light">Веб-презентация · мировой опыт · 2026</p>
-      <h1>Современные тенденции развития <em>менеджмента</em></h1>
-      <p class="cover__lead">
+  <section class="hero" id="cover" data-slide data-title="Титул">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__eyebrow">
+        <span class="pulse-dot"></span>
+        <span>2026</span>
+        <span class="hero__eyebrow-divider"></span>
+        <span>мировой опыт · веб-презентация</span>
+      </div>
+      <h1 class="hero__title">Современные тенденции развития <span class="gradient-text">менеджмента</span></h1>
+      <p class="hero__lead">
         От вертикальной иерархии — к адаптивным командам, человеко-центричным
         практикам и управлению в связке «человек + AI».
       </p>
-      <div class="cover__note">
+      <p class="hero__note">
         Классические подходы — системный, ситуационный, процессный и другие —
         намеренно не рассматриваются: они остаются в лекционном курсе.
         Фокус — на том, что меняет менеджмент сегодня.
-      </div>
-      <div class="cover__actions">
-        <a class="btn btn--solid" href="#trends">Смотреть 8 трендов</a>
+      </p>
+      <div class="hero__buttons">
+        <a class="btn btn--dark" href="#trends">Смотреть 8 трендов</a>
+        <a class="btn btn--outline" href="#people">Люди отрасли</a>
         <a class="btn btn--outline" href="#world">Мировой опыт</a>
-        <a class="btn btn--outline" href="#sources">Источники</a>
       </div>
-      <dl class="cover__stats">
-        <div><dt>8</dt><dd>трендов</dd></div>
-        <div><dt>6</dt><dd>регионов</dd></div>
-        <div><dt>20+</dt><dd>кейсов</dd></div>
-        <div><dt>2025–26</dt><dd>отчёты</dd></div>
-      </dl>
+      <div class="hero__stats">
+        <div><b>8</b><span>трендов</span></div>
+        <div><b>6</b><span>регионов</span></div>
+        <div><b>8</b><span>персоналий</span></div>
+        <div><b>12</b><span>источников</span></div>
+      </div>
       <a class="scroll-cue" href="#context" aria-label="Листать вниз"><span></span></a>
     </div>
   </section>
 
   <!-- 02 · CONTEXT -->
-  <section class="slide" id="context" data-slide data-title="Контекст">
-    <div class="slide-inner">
-      <div class="section-head reveal">
-        <p class="kicker">01 · Контекст</p>
-        <h2>Почему менеджмент снова меняется</h2>
-        <p class="section-lead">
-          Четыре силы одновременно меняют правила: технологии, люди, навыки
-          и ожидания общества. Вместе они сдвигают конкурентное преимущество
-          от контроля над ресурсами к скорости обучения и качеству решений.
+  <section class="section" id="context" data-slide data-title="Контекст">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">01 · Контекст</p>
+          <h2>Четыре силы меняют правила</h2>
+          <p class="section-lead">
+            Технологии, люди, навыки и ожидания общества действуют одновременно.
+            Вместе они сдвигают конкурентное преимущество от контроля над
+            ресурсами к скорости обучения и качеству решений.
+          </p>
+        </div>
+        <p class="section-head__note">
+          Цифры 2025–2026 годов — не прогноз на десятилетие, а сигнал:
+          привычная модель управления перестаёт давать прежний результат.
         </p>
       </div>
 
-      <div class="stat-grid">
-        <article class="stat-card reveal">
-          <p class="stat-card__tag">Технологии</p>
-          <p class="stat-card__num">71<span>%</span></p>
-          <p class="stat-card__text">
-            сотрудников «Frontier Firms» считают компанию процветающей —
-            против 37% в среднем по рынку. Причина — human-agent teams.
-          </p>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-card__icon">AI</div>
+          <p class="stat-card__value">71<span>%</span></p>
+          <p class="stat-card__label">сотрудников «Frontier Firms» считают компанию процветающей — против 37% в среднем по рынку</p>
           <p class="stat-card__src">Microsoft Work Trend Index, 2025</p>
         </article>
-        <article class="stat-card reveal">
-          <p class="stat-card__tag">Люди</p>
-          <p class="stat-card__num">20<span>%</span></p>
-          <p class="stat-card__text">
-            мировая вовлечённость в 2025 году — пятилетний минимум.
-            Потери оцениваются примерно в $10 трлн, около 9% мирового ВВП.
-          </p>
+        <article class="stat-card">
+          <div class="stat-card__icon">HR</div>
+          <p class="stat-card__value">20<span>%</span></p>
+          <p class="stat-card__label">мировая вовлечённость в 2025 году — пятилетний минимум; потери около $10 трлн</p>
           <p class="stat-card__src">Gallup, State of the Global Workplace, 2026</p>
         </article>
-        <article class="stat-card reveal">
-          <p class="stat-card__tag">Навыки</p>
-          <p class="stat-card__num">39<span>%</span></p>
-          <p class="stat-card__text">
-            ключевых навыков изменятся или устареют к 2030 году.
-            При этом появится 170 млн новых ролей и высвободится 92 млн.
-          </p>
+        <article class="stat-card">
+          <div class="stat-card__icon">SK</div>
+          <p class="stat-card__value">39<span>%</span></p>
+          <p class="stat-card__label">ключевых навыков изменятся или устареют к 2030 году; 170 млн новых ролей, 92 млн высвобожденных</p>
           <p class="stat-card__src">WEF, Future of Jobs Report, 2025</p>
         </article>
-        <article class="stat-card reveal">
-          <p class="stat-card__tag">Ожидания</p>
-          <p class="stat-card__num">13K<span>+</span></p>
-          <p class="stat-card__text">
-            руководителей по всему миру говорят о необходимости баланса
-            гибкости и стабильности, а также об «устойчивости человека».
-          </p>
+        <article class="stat-card">
+          <div class="stat-card__icon">EX</div>
+          <p class="stat-card__value">13K<span>+</span></p>
+          <p class="stat-card__label">руководителей говорят о балансе гибкости и стабильности, а также об «устойчивости человека»</p>
           <p class="stat-card__src">Deloitte, Global Human Capital Trends, 2025</p>
         </article>
       </div>
 
-      <blockquote class="pullquote reveal">
+      <blockquote class="quote-panel">
         «Менеджмент перестаёт быть профессией про контроль. Он становится
         профессией про создание условий, в которых люди и агенты принимают
         хорошие решения быстрее».
@@ -133,347 +138,232 @@
   </section>
 
   <!-- 03 · TREND MAP -->
-  <section class="slide slide--tight" id="trends" data-slide data-title="Карта трендов">
-    <div class="slide-inner">
-      <div class="section-head reveal">
-        <p class="kicker">02 · Карта трендов</p>
-        <h2>Восемь направлений, которые определяют практику</h2>
-        <p class="section-lead">
-          Это не взаимоисключающие модели, а набор линз. Зрелые организации
-          комбинируют несколько трендов одновременно — под свою стратегию,
-          культуру и зрелость данных.
-        </p>
-      </div>
-
-      <div class="trend-map">
-        <a class="trend-tile reveal" href="#t1"><span>01</span><b>Человеко-центричность</b><i>Психологическая безопасность, благополучие, смысл</i></a>
-        <a class="trend-tile reveal" href="#t2"><span>02</span><b>Организация на навыках</b><i>Навыки вместо дипломов и жёстких должностей</i></a>
-        <a class="trend-tile reveal" href="#t3"><span>03</span><b>Agile и продукт</b><i>Команды, циклы, решения у клиента</i></a>
-        <a class="trend-tile reveal" href="#t4"><span>04</span><b>Самоуправление</b><i>Сети команд вместо многоуровневой иерархии</i></a>
-        <a class="trend-tile reveal" href="#t5"><span>05</span><b>Гибридный труд</b><i>Асинхронность, результат, равный доступ</i></a>
-        <a class="trend-tile reveal" href="#t6"><span>06</span><b>Управление на данных</b><i>People analytics и доказательные решения</i></a>
-        <a class="trend-tile reveal" href="#t7"><span>07</span><b>AI-дополненный менеджмент</b><i>Люди и агенты в одной команде</i></a>
-        <a class="trend-tile reveal" href="#t8"><span>08</span><b>ESG и стейкхолдеры</b><i>Устойчивость как часть стратегии</i></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 04 · T1 -->
-  <section class="slide trend" id="t1" data-slide data-title="Человеко-центричность">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 01</p>
-        <h2>Человеко-центричный менеджмент</h2>
-        <p class="trend__summary">
-          Успех измеряется не только KPI, но и опытом сотрудника:
-          психологической безопасностью, благополучием и устойчивостью.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Deloitte описывает это как <b>human sustainability</b>: организация
-          развивает людей, а не только использует их. В центре — условия,
-          в которых человек может говорить о проблеме, пробовать новое
-          и восстанавливаться после нагрузки.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>Google, Project Aristotle.</b> Исследование эффективных команд
-            показало, что психологическая безопасность — главный фактор,
-            сильнее интеллекта участников и опыта лидера. Эми Эдмондсон
-            развила эту идею в концепции «бесстрашной организации».
+  <section class="section section--tint" id="trends" data-slide data-title="Карта трендов">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02 · Карта трендов</p>
+          <h2>Восемь направлений современного менеджмента</h2>
+          <p class="section-lead">
+            Это не взаимоисключающие модели, а набор линз. Зрелые организации
+            комбинируют несколько трендов одновременно — под свою стратегию,
+            культуру и зрелость данных.
           </p>
         </div>
-        <ul class="actions reveal">
-          <li>Регулярно измерять психологическую безопасность и eNPS, а не только удовлетворённость.</li>
-          <li>Учить руководителей коучингу, обратной связи и работе с конфликтом.</li>
-          <li>Проектировать нагрузку и восстановление как часть производственного процесса.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> «сначала человек, потом показатель» — это модель устойчивости, а не лозунг.</p>
+        <p class="section-head__note">Нажмите на направление, чтобы перейти к карточке с кейсом и выводом.</p>
+      </div>
+
+      <div class="trend-grid">
+        <a class="trend-tile" href="#t1"><span>01</span><b>Человеко-центричность</b><i>Психологическая безопасность, благополучие, смысл</i></a>
+        <a class="trend-tile" href="#t2"><span>02</span><b>Организация на навыках</b><i>Навыки вместо дипломов и жёстких должностей</i></a>
+        <a class="trend-tile" href="#t3"><span>03</span><b>Agile и продукт</b><i>Команды, циклы, решения у клиента</i></a>
+        <a class="trend-tile" href="#t4"><span>04</span><b>Самоуправление</b><i>Сети команд вместо многоуровневой иерархии</i></a>
+        <a class="trend-tile" href="#t5"><span>05</span><b>Гибридный труд</b><i>Асинхронность, результат, равный доступ</i></a>
+        <a class="trend-tile" href="#t6"><span>06</span><b>Управление на данных</b><i>People analytics и доказательные решения</i></a>
+        <a class="trend-tile" href="#t7"><span>07</span><b>AI-дополненный менеджмент</b><i>Люди и агенты в одной команде</i></a>
+        <a class="trend-tile" href="#t8"><span>08</span><b>ESG и стейкхолдеры</b><i>Устойчивость как часть стратегии</i></a>
       </div>
     </div>
   </section>
 
-  <!-- 05 · T2 -->
-  <section class="slide trend" id="t2" data-slide data-title="Организация на навыках">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 02</p>
-        <h2>Организация на основе навыков</h2>
-        <p class="trend__summary">
-          Людей подбирают, развивают и продвигают по навыкам и вкладу,
-          а не только по диплому, стажу и названию должности.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Skills-based organization разбирает работу на задачи и компетенции,
-          а затем собирает под них команды. Внутренние рынки талантов
-          позволяют закрывать проекты людьми из разных подразделений,
-          не раздувая штат.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>Unilever, Flex Experiences.</b> Внутренняя платформа гибких
-            проектов даёт сотрудникам временные роли в других командах.
-            <b>IBM</b> перестраивает найм и обучение вокруг навыков, а не
-            формальных требований к позиции. По данным Deloitte 2025,
-            около двух из трёх руководителей считают критически важной
-            настройку работы под навыки и поведенческие особенности людей.
+  <!-- 04 · TRENDS 1–4 -->
+  <section class="section" id="trends-1" data-slide data-title="Тренды 1–4">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">03 · Тренды 01–04</p>
+          <h2>Люди, навыки и автономия</h2>
+          <p class="section-lead">
+            Первый слой изменений — внутри организации: как она относится
+            к человеку, как находит таланты и как распределяет решения.
           </p>
         </div>
-        <ul class="actions reveal">
-          <li>Описать карту навыков команды, а не только функции и зоны ответственности.</li>
-          <li>Запустить внутренний маркетплейс проектов и стажировок между отделами.</li>
-          <li>Связать обучение с карьерными треками и реальными задачами.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> навык становится новой валютой организации — гибкой, переносимой и измеримой.</p>
+        <p class="section-head__note">У каждого тренда — мировой кейс и один практический вывод.</p>
+      </div>
+
+      <div class="trend-cards">
+        <article class="trend-card" id="t1">
+          <div class="trend-card__top"><span class="trend-card__num">01</span><span class="trend-card__tag">Люди</span></div>
+          <h3>Человеко-центричный менеджмент</h3>
+          <p>Успех измеряется не только KPI, но и опытом сотрудника: психологической безопасностью, благополучием и устойчивостью.</p>
+          <p class="trend-card__case"><b>Кейс.</b> Google, Project Aristotle: психологическая безопасность — главный фактор эффективности команды, сильнее интеллекта участников и опыта лидера. Эми Эдмондсон развила идею в концепции «бесстрашной организации».</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> «сначала человек, потом показатель» — это модель устойчивости, а не лозунг.</p>
+        </article>
+
+        <article class="trend-card" id="t2">
+          <div class="trend-card__top"><span class="trend-card__num">02</span><span class="trend-card__tag">Навыки</span></div>
+          <h3>Организация на основе навыков</h3>
+          <p>Людей подбирают, развивают и продвигают по навыкам и вкладу, а не только по диплому, стажу и названию должности.</p>
+          <p class="trend-card__case"><b>Кейс.</b> Unilever, Flex Experiences: внутренняя платформа гибких проектов даёт сотрудникам временные роли в других командах. IBM перестраивает найм и обучение вокруг навыков. Deloitte 2025: около двух из трёх руководителей считают настройку работы под навыки критически важной.</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> навык становится новой валютой организации — гибкой, переносимой и измеримой.</p>
+        </article>
+
+        <article class="trend-card" id="t3">
+          <div class="trend-card__top"><span class="trend-card__num">03</span><span class="trend-card__tag">Структура</span></div>
+          <h3>Agile и продуктовая модель</h3>
+          <p>Agile перестал быть набором командных ритуалов и стал операционной моделью: короткие циклы, прозрачные приоритеты, решения у клиента.</p>
+          <p class="trend-card__case"><b>Кейс.</b> ING перешла на squads и tribes, чтобы сократить время решений. Spotify известна автономными командами, но её чаще цитируют, чем копируют дословно. Marty Cagan в «Transformed» описывает переход от проектных команд к продуктовым.</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> agile — это скорость обучения, а не скорость спринтов.</p>
+        </article>
+
+        <article class="trend-card" id="t4">
+          <div class="trend-card__top"><span class="trend-card__num">04</span><span class="trend-card__tag">Структура</span></div>
+          <h3>Самоуправление и сети команд</h3>
+          <p>Часть компаний отказывается от многоуровневой иерархии в пользу небольших самоуправляемых команд и внутренних микропредприятий.</p>
+          <p class="trend-card__case"><b>Кейс.</b> Buurtzorg (Нидерланды) — около 950–1000 самоуправляемых команд до 12 медсестёр без среднего менеджмента. Haier (Китай) в модели Rendanheyi разбилась на тысячи микропредприятий. Zappos показал: отменить менеджмент недостаточно — нужны принципы и прозрачность.</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> самоуправление работает там, где есть доверие и прозрачность, а не там, где просто убрали начальников.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 06 · T3 -->
-  <section class="slide trend" id="t3" data-slide data-title="Agile и продукт">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 03</p>
-        <h2>Agile и продуктовая модель</h2>
-        <p class="trend__summary">
-          Agile перестал быть набором командных ритуалов и стал операционной
-          моделью: короткие циклы, прозрачные приоритеты, решения у клиента.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Product operating model — это не «делать больше», а «выбирать
-          правильное». Межфункциональные команды получают право решать,
-          а руководство задаёт стратегию, ограничения и метрики результата.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>ING</b> перешла на squads и tribes, чтобы сократить время
-            принятия решений. <b>Spotify</b> стала известна моделью автономных
-            команд — но её чаще цитируют, чем копируют дословно: важен принцип,
-            а не орга схема. <b>Marty Cagan</b> в книге «Transformed» описывает
-            переход от проектных команд к продуктовым.
+  <!-- 05 · TRENDS 5–8 -->
+  <section class="section section--tint" id="trends-2" data-slide data-title="Тренды 5–8">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">04 · Тренды 05–08</p>
+          <h2>Технологии, данные и ответственность</h2>
+          <p class="section-lead">
+            Второй слой — как организация работает с внешней средой:
+            пространством, данными, искусственным интеллектом и обществом.
           </p>
         </div>
-        <ul class="actions reveal">
-          <li>Дать командам право принимать решения в границах стратегии.</li>
-          <li>Мерить результат для клиента, а не количество задач и встреч.</li>
-          <li>Синхронизировать приоритеты через OKR или другой прозрачный контур.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> agile — это скорость обучения, а не скорость спринтов.</p>
+        <p class="section-head__note">Технология сама по себе не даёт преимущества — его даёт перестроенная работа вокруг неё.</p>
+      </div>
+
+      <div class="trend-cards">
+        <article class="trend-card" id="t5">
+          <div class="trend-card__top"><span class="trend-card__num">05</span><span class="trend-card__tag">Пространство</span></div>
+          <h3>Гибридный и распределённый труд</h3>
+          <p>Вопрос не «офис или удалёнка», а какие практики создают результат. Гибрид требует асинхронности, прозрачных целей и равного доступа.</p>
+          <p class="trend-card__case"><b>Кейс.</b> GitLab — полностью распределённая компания с культурой handbook-first: решения и процессы живут в открытом справочнике. McKinsey в 2025 году отмечает: возвращение в офис работает только вместе с изменением практик, а не как отдельный приказ.</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> гибрид — это дизайн работы, а не расписание.</p>
+        </article>
+
+        <article class="trend-card" id="t6">
+          <div class="trend-card__top"><span class="trend-card__num">06</span><span class="trend-card__tag">Данные</span></div>
+          <h3>Управление на основе данных</h3>
+          <p>Решения о людях всё чаще опираются на people analytics: воронку найма, вовлечённость, текучесть, карту навыков и предиктивные модели.</p>
+          <p class="trend-card__case"><b>Кейс.</b> Google строит people analytics как часть HR-стратегии — от эффективности команд до дизайна вознаграждения. IBM использует предиктивную аналитику текучести и вывод навыков из рабочих артефактов. Gartner описывает переход к «talent intelligence».</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> без гипотезы данные — просто шум; с гипотезой — конкурентное преимущество.</p>
+        </article>
+
+        <article class="trend-card" id="t7">
+          <div class="trend-card__top"><span class="trend-card__num">07</span><span class="trend-card__tag">AI</span></div>
+          <h3>AI-дополненный менеджмент</h3>
+          <p>AI-агенты входят в команды как исполнители рутинных и аналитических задач. Менеджер становится «agent boss» — постановщиком и контролёром.</p>
+          <p class="trend-card__case"><b>Кейс.</b> Microsoft Work Trend Index 2025 фиксирует «Frontier Firm»: intelligence on tap, human-agent teams и новую роль agent boss. Gartner в топ-трендах 2026 называет AI-native платформы, мультиагентные системы и physical AI. McKinsey отмечает тревогу части средних менеджеров — переобучение критично.</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> выигрывает не тот, кто внедрил AI, а тот, кто перестроил работу вокруг него.</p>
+        </article>
+
+        <article class="trend-card" id="t8">
+          <div class="trend-card__top"><span class="trend-card__num">08</span><span class="trend-card__tag">Среда</span></div>
+          <h3>ESG и управление стейкхолдерами</h3>
+          <p>Компании управляют не только прибылью, но и воздействием на сотрудников, общество и среду. ESG становится частью стратегии.</p>
+          <p class="trend-card__case"><b>Кейс.</b> Unilever встроила устойчивость в бренды через Sustainable Living Plan. BlackRock закрепил идею stakeholder capitalism в письмах CEO. В ЕС директива CSRD делает нефинансовую отчётность обязательной для всё большего числа компаний.</p>
+          <p class="trend-card__takeaway"><b>Вывод:</b> устойчивость — не отдельный департамент, а критерий качества стратегии.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 07 · T4 -->
-  <section class="slide trend" id="t4" data-slide data-title="Самоуправление">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 04</p>
-        <h2>Самоуправление и сети команд</h2>
-        <p class="trend__summary">
-          Часть компаний отказывается от многоуровневой иерархии в пользу
-          небольших самоуправляемых команд и внутренних микропредприятий.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Самоуправление — это не отсутствие структуры, а <b>архитектура
-          ответственности</b>: понятные принципы, прозрачные данные и сервисные
-          роли, которые поддерживают команды вместо того, чтобы командовать ими.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>Buurtzorg (Нидерланды)</b> — около 950–1000 самоуправляемых
-            команд до 12 медсестёр, без среднего менеджмента, при высокой
-            удовлетворённости клиентов. <b>Haier (Китай)</b> в модели
-            Rendanheyi разбилась на тысячи микропредприятий. <b>Valve</b>
-            работает без классической иерархии. При этом кейс Zappos
-            и holacracy показал: отменить менеджмент недостаточно — нужны
-            принципы, прозрачность и поддержка.
+  <!-- 06 · PEOPLE -->
+  <section class="section section--dark" id="people" data-slide data-title="Люди">
+    <div class="container">
+      <div class="section-head section-head--dark">
+        <div>
+          <p class="kicker kicker--light">05 · Люди</p>
+          <h2>Те, кто сдвинул управленческую практику</h2>
+          <p class="section-lead section-lead--light">
+            За каждым трендом стоят исследователи и руководители, которые
+            проверили идею на практике. Восемь имён, которые полезно знать.
           </p>
         </div>
-        <ul class="actions reveal">
-          <li>Начать с пилотной команды и чётко описать границы автономии.</li>
-          <li>Зафиксировать правила координации, эскалации и обмена знаниями.</li>
-          <li>Сохранить сервисные роли: финансы, юридическая поддержка, коучинг.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> самоуправление работает там, где есть доверие и прозрачность, а не там, где просто убрали начальников.</p>
+        <p class="section-head__note">
+          Это не рейтинг и не исчерпывающий список — скорее отправные точки
+          для самостоятельного чтения.
+        </p>
+      </div>
+
+      <div class="people-grid">
+        <article class="person-card">
+          <div class="person-card__avatar">ЭЭ</div>
+          <h3>Эми Эдмондсон</h3>
+          <p class="person-card__role">Harvard Business School</p>
+          <p>Ввела психологическую безопасность как условие обучения команд. Книга «The Fearless Organization».</p>
+          <span class="person-card__tag">Психологическая безопасность</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">ГХ</div>
+          <h3>Гари Хэмел</h3>
+          <p class="person-card__role">Humanocracy</p>
+          <p>Исследует, как бюрократию заменяет человеческая энергия, а не очередная реструктуризация.</p>
+          <span class="person-card__tag">Человеко-центричность</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">МК</div>
+          <h3>Марти Каган</h3>
+          <p class="person-card__role">Silicon Valley Product Group</p>
+          <p>Описал переход от проектных команд к продуктовым в книге «Transformed».</p>
+          <span class="person-card__tag">Продуктовая модель</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">РС</div>
+          <h3>Рикардо Семлер</h3>
+          <p class="person-card__role">Semco</p>
+          <p>Построил промышленную демократию: открытая информация, самоуправление, участие в решениях.</p>
+          <span class="person-card__tag">Самоуправление</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">ЙБ</div>
+          <h3>Йос де Блок</h3>
+          <p class="person-card__role">Buurtzorg</p>
+          <p>Создал сеть из 950+ самоуправляемых команд медсестёр без среднего менеджмента.</p>
+          <span class="person-card__tag">Сети команд</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">ЧЖ</div>
+          <h3>Чжан Жуйминь</h3>
+          <p class="person-card__role">Haier</p>
+          <p>Автор модели Rendanheyi: компания как экосистема тысяч микропредприятий.</p>
+          <span class="person-card__tag">Микропредприятия</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">СН</div>
+          <h3>Сатья Наделла</h3>
+          <p class="person-card__role">Microsoft</p>
+          <p>Сделал growth mindset операционной культурой и перестроил компанию вокруг облака и AI.</p>
+          <span class="person-card__tag">Культура обучения</span>
+        </article>
+        <article class="person-card">
+          <div class="person-card__avatar">ЛФ</div>
+          <h3>Ларри Финк</h3>
+          <p class="person-card__role">BlackRock</p>
+          <p>Закрепил stakeholder capitalism в повестке крупнейшего инвестора мира.</p>
+          <span class="person-card__tag">ESG и стейкхолдеры</span>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 08 · T5 -->
-  <section class="slide trend" id="t5" data-slide data-title="Гибридный труд">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 05</p>
-        <h2>Гибридный и распределённый труд</h2>
-        <p class="trend__summary">
-          Вопрос не «офис или удалёнка», а какие практики создают результат.
-          Гибрид требует асинхронности, прозрачных целей и равного доступа.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Политика присутствия сама по себе не повышает collaboration.
-          Работает дизайн: когда решения и знания зафиксированы в артефактах,
-          а встречи используются для обсуждения, а не для передачи статуса.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>GitLab</b> — полностью распределённая компания с культурой
-            handbook-first: решения и процессы живут в открытом справочнике.
-            <b>McKinsey</b> в 2025 году отмечает: возвращение в офис работает
-            только вместе с изменением практик, а не как отдельный приказ.
-            <b>Microsoft</b> описывает офис как хаб для коллаборации, а не
-            ежедневное место присутствия.
+  <!-- 07 · WORLD -->
+  <section class="section section--tint" id="world" data-slide data-title="Мировой опыт">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">06 · Мировой опыт</p>
+          <h2>Шесть регионов — шесть акцентов</h2>
+          <p class="section-lead">
+            Мировой опыт не универсален. Ниже — акценты, которые полезно
+            учитывать при адаптации практик, а не копировании чужой модели.
           </p>
         </div>
-        <ul class="actions reveal">
-          <li>Зафиксировать принципы гибрида: когда, зачем и кто встречается лично.</li>
-          <li>Инвестировать в асинхронные артефакты: решения, статусы, база знаний.</li>
-          <li>Обучать менеджеров управлению по результату, а не по присутствию.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> гибрид — это дизайн работы, а не расписание.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 09 · T6 -->
-  <section class="slide trend" id="t6" data-slide data-title="Управление на данных">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 06</p>
-        <h2>Управление на основе данных</h2>
-        <p class="trend__summary">
-          Решения о людях всё чаще опираются на people analytics: воронку
-          найма, вовлечённость, текучесть, карту навыков и предиктивные модели.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Данные не заменяют управленческое суждение — они делают его
-          проверяемым. Ключевой вопрос не «сколько метрик мы собрали»,
-          а «какую гипотезу мы проверяем и какое решение примем».
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>Google</b> строит people analytics как часть HR-стратегии:
-            от эффективности команд до дизайна вознаграждения. <b>IBM</b>
-            использует предиктивную аналитику текучести и вывод навыков
-            из рабочих артефактов. <b>Gartner</b> описывает переход
-            к «talent intelligence» — связке данных о людях, рынке и бизнесе.
-          </p>
-        </div>
-        <ul class="actions reveal">
-          <li>Выбрать 5–7 метрик, которые действительно связаны с бизнес-результатом.</li>
-          <li>Обеспечить качество, приватность и этику данных о сотрудниках.</li>
-          <li>Всегда начинать с гипотезы и решения, а не с дашборда.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> без гипотезы данные — просто шум; с гипотезой — конкурентное преимущество.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10 · T7 -->
-  <section class="slide trend" id="t7" data-slide data-title="AI-менеджмент">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 07</p>
-        <h2>AI-дополненный менеджмент</h2>
-        <p class="trend__summary">
-          AI-агенты входят в команды как исполнители рутинных и аналитических
-          задач. Менеджер становится «agent boss» — постановщиком и контролёром.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Речь не о замене людей, а о перераспределении работы. Рутина уходит
-          агентам, человеку остаются суждение, контекст, отношения и
-          ответственность за качество результата.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>Microsoft Work Trend Index 2025</b> фиксирует «Frontier Firm»:
-            intelligence on tap, human-agent teams и новую роль — agent boss.
-            <b>Gartner</b> в топ-трендах 2026 называет AI-native платформы,
-            мультиагентные системы и physical AI. <b>McKinsey</b> отмечает
-            тревогу части средних менеджеров из-за AI — поэтому переобучение
-            критично, а не опционально.
-          </p>
-        </div>
-        <ul class="actions reveal">
-          <li>Описать, какие задачи можно делегировать агентам, а какие — нет.</li>
-          <li>Ввести правила проверки, логирования и ответственности за решения AI.</li>
-          <li>Переобучить менеджеров: от контроля исполнения к оркестрации людей и агентов.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> выигрывает не тот, кто внедрил AI, а тот, кто перестроил работу вокруг него.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 11 · T8 -->
-  <section class="slide trend" id="t8" data-slide data-title="ESG и стейкхолдеры">
-    <div class="slide-inner trend__grid">
-      <div class="trend__head reveal">
-        <p class="kicker">Тренд 08</p>
-        <h2>ESG и управление стейкхолдерами</h2>
-        <p class="trend__summary">
-          Компании управляют не только прибылью, но и воздействием
-          на сотрудников, общество и среду. ESG становится частью стратегии.
-        </p>
-      </div>
-      <div class="trend__body">
-        <p class="reveal">
-          Устойчивость — это долгосрочная лицензия на работу. Она проявляется
-          не в отчёте для галереи, а в решениях: цепочка поставок, условия
-          труда, углеродный след, прозрачность и антикоррупционные практики.
-        </p>
-        <div class="case reveal">
-          <p class="case__label">Мировой опыт</p>
-          <p>
-            <b>Unilever</b> встроила устойчивость в бренды через Sustainable
-            Living Plan. <b>BlackRock</b> закрепил идею stakeholder capitalism
-            в письмах CEO. В ЕС директива <b>CSRD</b> делает нефинансовую
-            отчётность обязательной для всё большего числа компаний, а
-            сертификация <b>B Corp</b> измеряет воздействие независимо.
-          </p>
-        </div>
-        <ul class="actions reveal">
-          <li>Определить материальные темы и связать их с операционными целями.</li>
-          <li>Встроить ESG-метрики в управленческие решения и вознаграждение.</li>
-          <li>Измерять воздействие, а не только публиковать обещания.</li>
-        </ul>
-        <p class="trend__takeaway reveal"><b>Вывод:</b> устойчивость — не отдельный департамент, а критерий качества стратегии.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 12 · WORLD -->
-  <section class="slide" id="world" data-slide data-title="Мировой опыт">
-    <div class="slide-inner">
-      <div class="section-head reveal">
-        <p class="kicker">03 · Мировой опыт</p>
-        <h2>Шесть регионов — шесть акцентов</h2>
-        <p class="section-lead">
-          Мировой опыт не универсален. Ниже — акценты, которые полезно
-          учитывать при адаптации практик, а не копировании чужой модели.
-        </p>
+        <p class="section-head__note">Одинаковые инструменты дают разный результат в разной культуре и регуляторной среде.</p>
       </div>
 
       <div class="world-grid">
-        <article class="world-card reveal">
+        <article class="world-card">
           <p class="world-card__code">US</p>
           <h3>США</h3>
           <p>Ставка на данные, культуру и скорость продуктовых решений.</p>
@@ -483,7 +373,7 @@
             <li>Microsoft — growth mindset и AI-трансформация</li>
           </ul>
         </article>
-        <article class="world-card reveal">
+        <article class="world-card">
           <p class="world-card__code">EU</p>
           <h3>Западная Европа</h3>
           <p>Самоуправление, agile в крупных компаниях и регулирование ESG.</p>
@@ -493,7 +383,7 @@
             <li>Bosch — Industry 4.0 и обучение</li>
           </ul>
         </article>
-        <article class="world-card reveal">
+        <article class="world-card">
           <p class="world-card__code">NORD</p>
           <h3>Северная Европа</h3>
           <p>Децентрализация, доверие и минимальная иерархия.</p>
@@ -503,7 +393,7 @@
             <li>Культура согласия и долгосрочной занятости</li>
           </ul>
         </article>
-        <article class="world-card reveal">
+        <article class="world-card">
           <p class="world-card__code">JP</p>
           <h3>Япония</h3>
           <p>Непрерывные улучшения и бережливая культура в новой редакции.</p>
@@ -513,7 +403,7 @@
             <li>Качество как системная привычка, а не кампания</li>
           </ul>
         </article>
-        <article class="world-card reveal">
+        <article class="world-card">
           <p class="world-card__code">CN</p>
           <h3>Китай</h3>
           <p>Быстрое масштабирование и внутреннее предпринимательство.</p>
@@ -523,7 +413,7 @@
             <li>Конкуренция внутренних команд за результат</li>
           </ul>
         </article>
-        <article class="world-card reveal">
+        <article class="world-card">
           <p class="world-card__code">LATAM</p>
           <h3>Латинская Америка</h3>
           <p>Промышленная демократия и радикальная автономия.</p>
@@ -535,27 +425,33 @@
         </article>
       </div>
 
-      <aside class="caution reveal">
-        <b>Важно:</b> переносить чужую модель один в один опасно. Культура,
-        регулирование, зрелость данных и рынок труда определяют, что
-        сработает. Рабочий подход — адаптация принципа, а не копирование формы.
-      </aside>
+      <div class="world-spectrum" aria-label="Ключевой акцент каждого региона">
+        <div class="world-spectrum__item"><span>US</span><b>Данные</b><i style="--w: 92%"></i></div>
+        <div class="world-spectrum__item"><span>EU</span><b>Регулирование</b><i style="--w: 84%"></i></div>
+        <div class="world-spectrum__item"><span>NORD</span><b>Доверие</b><i style="--w: 78%"></i></div>
+        <div class="world-spectrum__item"><span>JP</span><b>Качество</b><i style="--w: 72%"></i></div>
+        <div class="world-spectrum__item"><span>CN</span><b>Скорость</b><i style="--w: 88%"></i></div>
+        <div class="world-spectrum__item"><span>LATAM</span><b>Автономия</b><i style="--w: 66%"></i></div>
+      </div>
     </div>
   </section>
 
-  <!-- 13 · COMPARE -->
-  <section class="slide" id="compare" data-slide data-title="Сравнение">
-    <div class="slide-inner">
-      <div class="section-head reveal">
-        <p class="kicker">04 · Сравнение</p>
-        <h2>Что меняется в управленческой практике</h2>
-        <p class="section-lead">
-          Обзорная рамка, а не замена лекционным моделям. Сравнение помогает
-          увидеть направление сдвига, но не утверждает, что иерархия исчезла.
-        </p>
+  <!-- 08 · COMPARE -->
+  <section class="section" id="compare" data-slide data-title="Сравнение">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">07 · Сравнение</p>
+          <h2>От иерархии к адаптивной сети</h2>
+          <p class="section-lead">
+            Обзорная рамка, а не замена лекционным моделям. Сравнение помогает
+            увидеть направление сдвига, но не утверждает, что иерархия исчезла.
+          </p>
+        </div>
+        <p class="section-head__note">В реальности полюса сосуществуют: даже адаптивные компании сохраняют элементы иерархии.</p>
       </div>
 
-      <div class="table-wrap reveal">
+      <div class="table-wrap">
         <table class="compare-table">
           <thead>
             <tr><th>Параметр</th><th>Классическая иерархия</th><th>Современная организация</th></tr>
@@ -572,32 +468,147 @@
         </table>
       </div>
 
-      <p class="table-note reveal">
-        В реальности эти полюса сосуществуют: даже самые адаптивные компании
-        сохраняют элементы иерархии — для безопасности, регулирования и
-        масштабирования.
+      <p class="table-note">
+        Практический смысл: не выбирать «правильную» структуру, а определить,
+        какие решения должны приниматься быстрее и где именно для этого нужно
+        больше автономии.
       </p>
     </div>
   </section>
 
-  <!-- 14 · CONCLUSIONS -->
-  <section class="slide" id="conclusions" data-slide data-title="Выводы">
-    <div class="slide-inner">
-      <div class="section-head reveal">
-        <p class="kicker">05 · Выводы</p>
-        <h2>Шесть принципов современного менеджмента</h2>
+  <!-- 09 · MODEL -->
+  <section class="section section--tint" id="model" data-slide data-title="Анатомия организации">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">08 · Операционная модель</p>
+          <h2>Анатомия современной организации</h2>
+          <p class="section-lead">
+            Семь слоёв, которые работают как система. Вытащить один слой
+            и ожидать результата — самая частая ошибка внедрения.
+          </p>
+        </div>
+        <p class="section-head__note">Ширина полосы показывает, насколько слой связан с остальными: чем выше, тем больше рычаг.</p>
+      </div>
+
+      <div class="anatomy">
+        <div class="anatomy__row" style="--w: 100%">
+          <span class="anatomy__num">01</span>
+          <div class="anatomy__body"><h3>Смысл и стратегия</h3><p>Зачем организация существует и по каким критериям принимает решения.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+        <div class="anatomy__row" style="--w: 92%">
+          <span class="anatomy__num">02</span>
+          <div class="anatomy__body"><h3>Люди и безопасность</h3><p>Условия, в которых можно говорить правду, ошибаться и учиться.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+        <div class="anatomy__row" style="--w: 84%">
+          <span class="anatomy__num">03</span>
+          <div class="anatomy__body"><h3>Команды и автономия</h3><p>Решения там, где появляется знание, а не только наверху.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+        <div class="anatomy__row" style="--w: 76%">
+          <span class="anatomy__num">04</span>
+          <div class="anatomy__body"><h3>Навыки и внутренний рынок</h3><p>Люди растут через задачи и проекты, а не только через должности.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+        <div class="anatomy__row" style="--w: 68%">
+          <span class="anatomy__num">05</span>
+          <div class="anatomy__body"><h3>Данные и обратная связь</h3><p>Гипотезы, метрики и проверка решений вместо интуиции без опоры.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+        <div class="anatomy__row" style="--w: 64%">
+          <span class="anatomy__num">06</span>
+          <div class="anatomy__body"><h3>AI-агенты и автоматизация</h3><p>Рутина уходит агентам; человеку остаются суждение и ответственность.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+        <div class="anatomy__row" style="--w: 58%">
+          <span class="anatomy__num">07</span>
+          <div class="anatomy__body"><h3>ESG и стейкхолдеры</h3><p>Долгосрочная лицензия на работу: сотрудники, общество, среда.</p></div>
+          <i class="anatomy__bar"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · ROADMAP -->
+  <section class="section" id="roadmap" data-slide data-title="90 дней">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">09 · Практика</p>
+          <h2>С чего начать: 90 дней</h2>
+          <p class="section-lead">
+            Внедрение лучше начинать с одного процесса и одной команды.
+            Задача первых 90 дней — не «внедрить тренд», а получить проверяемый
+            результат и обратную связь.
+          </p>
+        </div>
+        <p class="section-head__note">Три фазы, по три действия в каждой. Дальше — решение о масштабировании.</p>
+      </div>
+
+      <div class="roadmap">
+        <article class="phase-card">
+          <p class="phase-card__step">0–30 дней</p>
+          <h3>Диагностика</h3>
+          <ul>
+            <li>Выбрать один бизнес-процесс и измерить его базовые метрики.</li>
+            <li>Провести интервью с командой: где решения тормозят и почему.</li>
+            <li>Определить 5–7 метрик, связанных с результатом, а не с активностью.</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <p class="phase-card__step">31–60 дней</p>
+          <h3>Пилот</h3>
+          <ul>
+            <li>Дать команде автономию в чётких границах и зафиксировать правила эскалации.</li>
+            <li>Убрать одну рутину в AI-агента или автоматизацию с проверкой качества.</li>
+            <li>Ввести еженедельный обзор гипотез и короткий ретро-цикл.</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <p class="phase-card__step">61–90 дней</p>
+          <h3>Масштабирование</h3>
+          <ul>
+            <li>Сравнить результат с базовой линией и посчитать эффект.</li>
+            <li>Описать рабочий принцип так, чтобы его можно было перенести.</li>
+            <li>Обучить руководителей коучингу и работе с новой моделью.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="caution">
+        <b>Важно:</b> переносить чужую модель один в один опасно. Культура,
+        регулирование, зрелость данных и рынок труда определяют, что
+        сработает. Рабочий подход — адаптация принципа, а не копирование формы.
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 · CONCLUSIONS -->
+  <section class="section section--tint" id="conclusions" data-slide data-title="Выводы">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">10 · Выводы</p>
+          <h2>Шесть принципов современного менеджмента</h2>
+          <p class="section-lead">
+            Это не готовые рецепты, а рамка для решений. Проверяйте её
+            на своих данных и своём контексте.
+          </p>
+        </div>
       </div>
 
       <ol class="principles">
-        <li class="reveal"><span>01</span><p><b>Цель — адаптивность, а не идеальная структура.</b> Любая модель устаревает; способность перестраиваться важнее схемы.</p></li>
-        <li class="reveal"><span>02</span><p><b>Человек — источник устойчивости.</b> Психологическая безопасность и благополучие напрямую влияют на качество решений.</p></li>
-        <li class="reveal"><span>03</span><p><b>Навыки важнее должностей.</b> Внутренние рынки талантов и обучение дают гибкость, которую не даёт штатное расписание.</p></li>
-        <li class="reveal"><span>04</span><p><b>Данные усиливают суждение, но не заменяют его.</b> Начинайте с гипотезы и решения, а не с дашборда.</p></li>
-        <li class="reveal"><span>05</span><p><b>AI — участник команды.</b> Нужны правила, проверка и новая роль менеджера-оркестратора.</p></li>
-        <li class="reveal"><span>06</span><p><b>Мировой опыт адаптируют, а не копируют.</b> Работает принцип, а не форма; культура и контекст решают.</p></li>
+        <li><span>01</span><p><b>Цель — адаптивность, а не идеальная структура.</b> Любая модель устаревает; способность перестраиваться важнее схемы.</p></li>
+        <li><span>02</span><p><b>Человек — источник устойчивости.</b> Психологическая безопасность и благополучие напрямую влияют на качество решений.</p></li>
+        <li><span>03</span><p><b>Навыки важнее должностей.</b> Внутренние рынки талантов и обучение дают гибкость, которую не даёт штатное расписание.</p></li>
+        <li><span>04</span><p><b>Данные усиливают суждение, но не заменяют его.</b> Начинайте с гипотезы и решения, а не с дашборда.</p></li>
+        <li><span>05</span><p><b>AI — участник команды.</b> Нужны правила, проверка и новая роль менеджера-оркестратора.</p></li>
+        <li><span>06</span><p><b>Мировой опыт адаптируют, а не копируют.</b> Работает принцип, а не форма; культура и контекст решают.</p></li>
       </ol>
 
-      <div class="closing reveal">
+      <div class="closing">
         <p class="closing__kicker">Главная мысль</p>
         <p class="closing__text">
           Современный менеджмент — это не набор инструментов, а способ
@@ -608,35 +619,37 @@
     </div>
   </section>
 
-  <!-- 15 · SOURCES -->
-  <section class="slide" id="sources" data-slide data-title="Источники">
-    <div class="slide-inner">
-      <div class="section-head reveal">
-        <p class="kicker">06 · Источники</p>
-        <h2>На чём построена презентация</h2>
-        <p class="section-lead">
-          Публичные отчёты 2025–2026 годов, книги и исследовательские кейсы.
-          Цифры приведены по указанным источникам; презентация носит обзорный
-          характер и не заменяет систематический обзор литературы.
-        </p>
+  <!-- 12 · SOURCES -->
+  <section class="section" id="sources" data-slide data-title="Источники">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">11 · Источники</p>
+          <h2>На чём построена презентация</h2>
+          <p class="section-lead">
+            Публичные отчёты 2025–2026 годов, книги и исследовательские кейсы.
+            Цифры приведены по указанным источникам; презентация носит обзорный
+            характер и не заменяет систематический обзор литературы.
+          </p>
+        </div>
       </div>
 
       <ol class="sources">
-        <li class="reveal"><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">World Economic Forum. Future of Jobs Report 2025</a><span>39% навыков, 170 млн новых и 92 млн высвобожденных ролей к 2030</span></li>
-        <li class="reveal"><a href="https://www.deloitte.com/us/en/insights/focus/human-capital-trends.html" target="_blank" rel="noopener">Deloitte. Global Human Capital Trends 2025</a><span>13 000+ руководителей; human sustainability и баланс гибкости</span></li>
-        <li class="reveal"><a href="https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx" target="_blank" rel="noopener">Gallup. State of the Global Workplace 2026</a><span>20% вовлечённости и $10 трлн потерь производительности</span></li>
-        <li class="reveal"><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener">Microsoft. Work Trend Index 2025</a><span>Frontier Firm, human-agent teams, agent boss</span></li>
-        <li class="reveal"><a href="https://www.gartner.com/en/articles/top-technology-trends-2026" target="_blank" rel="noopener">Gartner. Top Strategic Technology Trends 2026</a><span>AI-native платформы, мультиагентные системы, physical AI</span></li>
-        <li class="reveal"><a href="https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights" target="_blank" rel="noopener">McKinsey. State of Organizations / HR Monitor 2025</a><span>Гибрид, средний менеджмент, тревога из-за AI</span></li>
-        <li class="reveal"><a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=62594" target="_blank" rel="noopener">Harvard Business School. Buurtzorg case</a><span>10 000 медсестёр, около 950 самоуправляемых команд</span></li>
-        <li class="reveal"><a href="https://www.garyhamel.com/books" target="_blank" rel="noopener">G. Hamel, M. Zanini. Humanocracy, 2020</a><span>Бюрократия vs человеко-центричная организация, Haier</span></li>
-        <li class="reveal"><a href="https://www.svpg.com/transformed/" target="_blank" rel="noopener">M. Cagan. Transformed, 2024</a><span>Переход от проектных команд к продуктовым</span></li>
-        <li class="reveal"><a href="https://www.amazon.com/dp/0679428888" target="_blank" rel="noopener">R. Semler. Maverick, 1993</a><span>Промышленная демократия и самоуправление в Semco</span></li>
-        <li class="reveal"><a href="https://www.unilever.com/sustainability/" target="_blank" rel="noopener">Unilever. Sustainable Living Plan</a><span>Встраивание устойчивости в бренды и цепочку поставок</span></li>
-        <li class="reveal"><a href="https://www.blackrock.com/corporate/investor-relations/larry-fink-ceo-letter" target="_blank" rel="noopener">BlackRock. CEO letter</a><span>Stakeholder capitalism и долгосрочная стоимость</span></li>
+        <li><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">World Economic Forum. Future of Jobs Report 2025</a><span>39% навыков, 170 млн новых и 92 млн высвобожденных ролей к 2030</span></li>
+        <li><a href="https://www.deloitte.com/us/en/insights/focus/human-capital-trends.html" target="_blank" rel="noopener">Deloitte. Global Human Capital Trends 2025</a><span>13 000+ руководителей; human sustainability и баланс гибкости</span></li>
+        <li><a href="https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx" target="_blank" rel="noopener">Gallup. State of the Global Workplace 2026</a><span>20% вовлечённости и $10 трлн потерь производительности</span></li>
+        <li><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener">Microsoft. Work Trend Index 2025</a><span>Frontier Firm, human-agent teams, agent boss</span></li>
+        <li><a href="https://www.gartner.com/en/articles/top-technology-trends-2026" target="_blank" rel="noopener">Gartner. Top Strategic Technology Trends 2026</a><span>AI-native платформы, мультиагентные системы, physical AI</span></li>
+        <li><a href="https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights" target="_blank" rel="noopener">McKinsey. State of Organizations / HR Monitor 2025</a><span>Гибрид, средний менеджмент, тревога из-за AI</span></li>
+        <li><a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=62594" target="_blank" rel="noopener">Harvard Business School. Buurtzorg case</a><span>10 000 медсестёр, около 950 самоуправляемых команд</span></li>
+        <li><a href="https://www.garyhamel.com/books" target="_blank" rel="noopener">G. Hamel, M. Zanini. Humanocracy, 2020</a><span>Бюрократия vs человеко-центричная организация, Haier</span></li>
+        <li><a href="https://www.svpg.com/transformed/" target="_blank" rel="noopener">M. Cagan. Transformed, 2024</a><span>Переход от проектных команд к продуктовым</span></li>
+        <li><a href="https://www.amazon.com/dp/0679428888" target="_blank" rel="noopener">R. Semler. Maverick, 1993</a><span>Промышленная демократия и самоуправление в Semco</span></li>
+        <li><a href="https://www.unilever.com/sustainability/" target="_blank" rel="noopener">Unilever. Sustainable Living Plan</a><span>Встраивание устойчивости в бренды и цепочку поставок</span></li>
+        <li><a href="https://www.blackrock.com/corporate/investor-relations/larry-fink-ceo-letter" target="_blank" rel="noopener">BlackRock. CEO letter</a><span>Stakeholder capitalism и долгосрочная стоимость</span></li>
       </ol>
 
-      <p class="disclaimer reveal">
+      <p class="disclaimer">
         Материал подготовлен как веб-презентация. Классические подходы
         (системный, ситуационный, процессный и др.) намеренно вынесены
         за рамки — они относятся к лекционному курсу.
@@ -647,12 +660,12 @@
 </main>
 
 <footer class="footer">
-  <div class="footer__inner">
+  <div class="container footer__inner">
     <div class="footer__brand">
       <img src="./assets/mark.svg" alt="" width="28" height="28" />
-      <span>Современные тенденции развития менеджмента</span>
+      <span>MGMT<span class="brand__slash">/</span>TRENDS</span>
     </div>
-    <p>Веб-презентация · мировой опыт · 2026</p>
+    <p>Современные тенденции развития менеджмента · мировой опыт · 2026</p>
     <a href="#cover">Наверх ↑</a>
   </div>
 </footer>
